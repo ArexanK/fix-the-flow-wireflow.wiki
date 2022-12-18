@@ -1,0 +1,3 @@
+Probleemoplossend vermogen: Student schetst om gedachten en processen te verkennen.
+
+Het probleem dat leden van de Oba geen aanbevelingen kregen bij het maken van een account. Om dit probleem op te lossen, heb ik een vragenlijst ontworpen om de interesses en voorkeuren van de leden te achterhalen. Door de vragenlijst te schetsen en wireflow te maken, kon ik de verschillende stappen visualiseren en organiseren om ervoor te zorgen dat de online vragenlijst duidelijk en gemakkelijk in te vullen waren en om de interesses en voorkeuren van de leden te achterhalen. Dit zal helpen om de diensten van de bibliotheek te verbeteren en om ervoor te zorgen dat leden relevante aanbevelingen krijgen bij het maken van een account.
